@@ -13,4 +13,8 @@ public class ExcelDataProvider {
     public static void main(String args[]){
         excelData();
     }
+    public Object[][] getData(String string, String string2) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getData'");
+    }
 }
